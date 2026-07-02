@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0b10;
+  color: #ffffff;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+}
+
+/* 🧠 Главный заголовок Brokerator */
+.glitch {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 70px;
+  color: #ff2e2e;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  text-shadow:
+    2px 2px 0 #000,
+    -2px -2px 0 #000,
+    0 0 10px #ff0000;
+
+  animation: flicker 1.6s infinite alternate;
+}
+
+/* ✨ подзаголовок */
+.tagline {
+  margin-top: 15px;
+  font-size: 36px;
+
+  color: #C0C0C0;
+
+  /* 🧱 чёрная обводка */
+  text-shadow:
+    2px 2px 0 #000,
+    -2px -2px 0 #000,
+    2px -2px 0 #000,
+    -2px 2px 0 #000;
+
+  opacity: 1;
+}
+
+/* 🔘 кнопка */
+button {
+  margin-top: 25px;
+
+  width: 90px;
+  height: 90px;
+
+  border-radius: 50%;
+
+  font-size: 20px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  background: #ff2e2e;
+  border: none;
+  color: white;
+
+  text-transform: uppercase;
+  letter-spacing: 1px;
+
+  box-shadow:
+    0 0 10px rgba(255, 46, 46, 0.6),
+    0 0 25px rgba(255, 46, 46, 0.3);
+
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+/* 📦 результат */
+#result h2 {
+  font-weight: normal;
+  margin-top: 30px;
+}
+
+#result p {
+  font-weight: normal;
+  margin-top: 30px;
+}
+
+/* 💀 эффект мерцания */
+@keyframes flicker {
+  0% {
+    opacity: 1;
+    text-shadow:
+      2px 2px 0 #000,
+      -2px -2px 0 #000,
+      0 0 5px #ff0000;
+  }
+
+  50% {
+    opacity: 0.85;
+    text-shadow:
+      2px 2px 0 #000,
+      -2px -2px 0 #000,
+      0 0 15px #ff0000;
+  }
+
+  100% {
+    opacity: 1;
+    text-shadow:
+      2px 2px 0 #000,
+      -2px -2px 0 #000,
+      0 0 8px #ff0000;
+  }
+}
